@@ -1,14 +1,71 @@
-
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Change Calculator</title>
-  </head>
-  <body>
-    <!-- Write your markup here -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Change Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-    <!-- Don't forget to add your <script> tag here -->
+  <h1>Change Calculator</h1>
 
-  </body>
+  <div class="container">
+
+    <!-- INPUTS -->
+    <div class="inputs">
+      <label for="amount-due">Sale Amount ($):</label>
+      <input type="number" id="amount-due" step="0.01" placeholder="Enter sale amount" />
+
+      <label for="amount-received">Amount Tendered ($):</label>
+      <div class="tendered-input">
+        <input type="number" id="amount-received" step="0.01" placeholder="Enter amount received" />
+        <button id="clearTendered" class="secondary-btn">Clear</button>
+      </div>
+
+      <button id="calculate-change">Calculate Change</button>
+      <button id="newSale" style="display:none; background-color:#555;">New Sale</button>
+
+      <div id="totalChange">Change Due: $0.00</div>
+      <div id="tenderedTotal" style="display:none;"></div>
+
+      <!-- Test-required hidden outputs -->
+      <div class="test-output">
+        <p id="dollars-output">0</p>
+        <p id="quarters-output">0</p>
+        <p id="dimes-output">0</p>
+        <p id="nickels-output">0</p>
+        <p id="pennies-output">0</p>
+      </div>
+    </div>
+
+    <!-- CHANGE SECTIONS -->
+    <div class="change-sections">
+
+      <div class="bills">
+        <h2 class="section-title">Bills</h2>
+        <div class="divider"></div>
+
+        <div class="coin"><img class="money bill" src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Obverse_of_the_series_2009_%24100_Federal_Reserve_Note.jpg"><span id="hundreds">$100 Bills: 0</span></div>
+        <div class="coin"><img class="money bill" src="https://upload.wikimedia.org/wikipedia/commons/0/09/50_USD_Series_2004_Note_Front.jpg"><span id="fifties">$50 Bills: 0</span></div>
+        <div class="coin"><img class="money bill" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/US_%2420_Series_2006_Obverse.jpg/1920px-US_%2420_Series_2006_Obverse.jpg"><span id="twenties">$20 Bills: 0</span></div>
+        <div class="coin"><img class="money bill" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/US10dollarbill-Series_2004A.jpg/1920px-US10dollarbill-Series_2004A.jpg"><span id="tens">$10 Bills: 0</span></div>
+        <div class="coin"><img class="money bill" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/US_%245_Series_2006_obverse.jpg/1920px-US_%245_Series_2006_obverse.jpg"><span id="fives">$5 Bills: 0</span></div>
+        <div class="coin"><img class="money bill" src="https://upload.wikimedia.org/wikipedia/commons/2/23/US_one_dollar_bill%2C_obverse%2C_series_2009.jpg"><span id="ones">$1 Bills: 0</span></div>
+      </div>
+
+      <div class="coins">
+        <h2 class="section-title">Coins</h2>
+        <div class="divider"></div>
+
+        <div class="coin"><img class="money" src="https://upload.wikimedia.org/wikipedia/commons/2/28/98_quarter_obverse.png"><span id="quarters-label-count">0</span></div>
+        <div class="coin"><img class="money" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Dime_Obverse_13.png/1024px-Dime_Obverse_13.png"><span id="dimes-label-count">0</span></div>
+        <div class="coin"><img class="money" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Jefferson-Nickel-Unc-Obv.jpg/1024px-Jefferson-Nickel-Unc-Obv.jpg"><span id="nickels-label-count">0</span></div>
+        <div class="coin"><img class="money" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/US_One_Cent_Obv.png/1024px-US_One_Cent_Obv.png"><span id="pennies-label-count">0</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
 </html>
