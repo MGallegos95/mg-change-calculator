@@ -190,7 +190,7 @@ button:hover { background-color: #5b0099; }
   h1 { font-size: 36px; }
 }
 
-/* Hide test-only output numbers from view (but keep in DOM for tests) */
+/* Hide test-only output */
 .test-output p {
   display: none;
 }
