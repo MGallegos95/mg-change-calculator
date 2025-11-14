@@ -10,7 +10,7 @@ body {
   color: white;
 }
 
-/* === Header === */
+/* Header */
 h1 {
   text-align: center;
   margin-bottom: 30px;
@@ -19,7 +19,7 @@ h1 {
   font-weight: bold;
 }
 
-/* === Main Container === */
+/* Main Container */
 .container {
   width: 90%;
   max-width: 1000px;
@@ -33,7 +33,7 @@ h1 {
 /* Inputs full width at top */
 .inputs { width: 100%; }
 
-/* Results (the 5 <p> required by tests) */
+/* Results by tests */
 .change-results { margin-top: 20px; }
 .results-grid {
   display: grid;
@@ -47,7 +47,7 @@ h1 {
   font-weight: bold;
 }
 
-/* Bills / Coins side-by-side under inputs */
+/* Bills / Coins inputs */
 .change-sections {
   display: flex;
   justify-content: space-between;
@@ -140,7 +140,7 @@ button:hover { background-color: #5b0099; }
 }
 .shake { animation: shake 0.5s ease; }
 
-/* Bills & coins visuals */
+/* Bills & coins */
 .coin {
   width: 100%;
   display: flex;

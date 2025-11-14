@@ -155,9 +155,8 @@ newSaleBtn.addEventListener("click", () => {
   totalBox.textContent = "Change Due: $0.00";
   tenderedDisplay.style.display = "none";
 
-  // 🔧 Remove red "owed" and shake effects
+  // Removeeffects
   totalBox.classList.remove("owed", "shake");
 
-  // Reset displayed results
   clearOutputs();
 });
